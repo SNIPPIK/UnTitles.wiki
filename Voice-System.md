@@ -22,11 +22,11 @@
 
 - `VoiceConnection` включает в себя:
   - `WebSocket`: связь с Voice Gateway
-  - `UDP Socket`: для отправки аудио RTP-пакетов
-  - `Encryptor`: SRTP/DAVE-шифрование пакетов
-  - `LifecycleManager`: контроль над состояниями подключения
-  - `PacketScheduler`: контроль частоты отправки пакетов и SILENT_FRAME
-  - `EpochManager`: при использовании DAVE
+  - `UDP Socket`: для отправки аудио c заголовками RTP-пакетов
+  - `SRTPClient`: SRTP-шифрование пакетов
+  - `HeartManager`: контроль над состояниями подключения
+  - `OpusEncoder`: контроль частоты отправки пакетов и SILENT_FRAME
+  - `DAVESession`: при использовании DAVE, DAVE-шифрование пакетов
 
 - Состояния подключения:
   - `idle` → `connecting` → `ready`
@@ -40,32 +40,6 @@
 - При включённой DAVE поддержке — MLS-базированное шифрование
 - Переключение `prepareTransition()` → `executeTransition()` → `commit()`
 - Поддержка внешнего отправителя и передач ключей
-
----
-
-## 🔄 Обработка событий
-
-- `on("state")`: смена состояния (connecting, ready, disconnected)
-- `on("error")`: ошибки WebSocket или UDP
-- `on("trace")`: трассировка внутренней логики (при debug)
-- `on("packet")`: отправка RTP пакета
-
----
-
-## 📦 Пример использования
-
-```ts
-const connection = new VoiceConnection(guildId, channelId);
-
-connection.on("state", (state) => {
-  console.log(`Voice state changed: ${state}`);
-});
-
-connection.on("ready", () => {
-  console.log("Voice connection is ready!");
-  connection.packet = SILENT_FRAME; // Отправка тишины
-});
-```
 
 ---
 
