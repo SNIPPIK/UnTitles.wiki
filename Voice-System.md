@@ -14,7 +14,7 @@
 - Интеграция с циклической системой `BaseCycle`
 - Работа с SILENT_FRAME для паузы
 - Расширяемый механизм подключения с трибунами, RTC state, IP discovery
-- Поддержка DAVE (Discord Audio Voice Encryption) — при наличии
+- Поддержка DAVE (Discord Audio Voice Encryption) — при наличии `@snazzah/davey`
 
 ---
 
