@@ -1,2 +1,2 @@
-# Exapmle
+# Example
 - Coming soon
