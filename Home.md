@@ -1,10 +1,11 @@
-## Добро пожаловать в Wiki проекта UnTitles — продвинутого аудио движка для Discord ботов
-
+# RU
+## Добро пожаловать в Wiki проекта UnTitles
 #### Возможны не точности! Так как это просто набросок
 
-#### Вклад и лицензия
-Пожалуйста, ознакомьтесь с [Лицензией](https://github.com/SNIPPIK/UnTitles/blob/main/LICENSE) и правилами вклада. Проект строго запрещает удаление авторства.
-
+---
+# EN
+## Welcome to the UnTitles Project Wiki
+#### Some inaccuracies may occur! This is just a rough draft.
 
 
 
