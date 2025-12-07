@@ -1,5 +1,5 @@
 # Voice System
-- WS (WebSocket)
+- [WS (WebSocket)](https://github.com/SNIPPIK/UnTitles/wiki/Voice%E2%80%90WebSocket)
 - DAVE (E2E Encryption)
 - UDP & RTP & Sodium
 - Adapter
