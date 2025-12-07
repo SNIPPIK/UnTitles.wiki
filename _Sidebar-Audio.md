@@ -1,11 +1,8 @@
-# Handler System
-- Commands
-- Events
-- Middlewares
-- Components
-- Rest/API (Platforms)
-
----
+# Voice System
+- WS (WebSocket)
+- DAVE (E2E Encryption)
+- UDP & RTP & Sodium
+- Adapter
 
 # Audio System
 - Opus
@@ -19,15 +16,16 @@
 
 ---
 
-Voice System
-- WS (WebSocket)
-- DAVE (E2E Encryption)
-- UDP & RTP & Sodium
-- Adapter
+# Handler System
+- Commands
+- Events
+- Middlewares
+- Components
+- Rest/API (Platforms)
 
 ---
 
-Tools
+# Tools
 - TimeCycle
 - SimpleWorker
 - TypedEmitter
